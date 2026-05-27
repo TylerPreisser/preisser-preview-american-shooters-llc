@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title desc">
+  <title id="title">Local store utility map</title>
+  <desc id="desc">A stylized local map showing routes to store hours, directions, departments, and staff contact.</desc>
+  <rect width="720" height="480" fill="#e8f1f4"/>
+  <path d="M0 382h720v98H0z" fill="#dfe8dc"/>
+  <path d="M84 420c110-64 164-78 242-54 64 19 108 7 166-35 59-42 123-45 210-11" fill="none" stroke="#9eb7aa" stroke-width="26" stroke-linecap="round"/>
+  <path d="M84 420c110-64 164-78 242-54 64 19 108 7 166-35 59-42 123-45 210-11" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 18"/>
+  <rect x="62" y="58" width="244" height="172" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="2"/>
+  <rect x="88" y="88" width="192" height="42" rx="5" fill="#245b43"/>
+  <text x="184" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">AMERICAN SHOOTERS</text>
+  <rect x="104" y="148" width="52" height="82" fill="#c9903e"/>
+  <rect x="174" y="156" width="78" height="46" fill="#e8f1f4" stroke="#9eb7aa"/>
+  <path d="M44 230h286" stroke="#a85129" stroke-width="8" stroke-linecap="round"/>
+  <g transform="translate(408 74)">
+    <rect width="234" height="292" rx="8" fill="#ffffff" stroke="#cfd8d2" stroke-width="2"/>
+    <text x="28" y="48" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#18201d">Quick store info</text>
+    <circle cx="34" cy="92" r="14" fill="#245b43"/>
+    <path d="M29 92h10M34 87v10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <text x="62" y="99" font-family="Arial, sans-serif" font-size="18" fill="#18201d">Call staff</text>
+    <circle cx="34" cy="146" r="14" fill="#a85129"/>
+    <path d="M29 146h10M34 141v10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <text x="62" y="153" font-family="Arial, sans-serif" font-size="18" fill="#18201d">Get directions</text>
+    <circle cx="34" cy="200" r="14" fill="#c9903e"/>
+    <path d="M29 200h10M34 195v10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <text x="62" y="207" font-family="Arial, sans-serif" font-size="18" fill="#18201d">Check hours</text>
+    <circle cx="34" cy="254" r="14" fill="#245b43"/>
+    <path d="M29 254h10M34 249v10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <text x="62" y="261" font-family="Arial, sans-serif" font-size="18" fill="#18201d">Ask a question</text>
+  </g>
+  <g transform="translate(96 278)">
+    <rect width="212" height="80" rx="8" fill="#153b2b"/>
+    <text x="24" y="32" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">2503 Vine St</text>
+    <text x="24" y="58" font-family="Arial, sans-serif" font-size="15" fill="#dce8df">Hays, KS 67601</text>
+  </g>
+  <circle cx="360" cy="365" r="20" fill="#a85129"/>
+  <circle cx="360" cy="365" r="8" fill="#ffffff"/>
+</svg>
